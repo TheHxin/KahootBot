@@ -100,8 +100,7 @@ def EnterGame():
         driver.find_element("id","nickname").send_keys(input("Enter Nickname: "))
         driver.find_element("id","nickname").submit()
         return
-    elif url_mode == "s":
-        return
+
 def DoRound():
     mode = input("[T]ext or [I]mage mode (0 to exit): ").lower()
     if mode == "t":
